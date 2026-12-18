@@ -12,7 +12,7 @@ library(ggplot2)
 #==========================================================================================================================================================================
 # 1. Loading Data, Detecting Duplicates, and Structuring the Data
 #==========================================================================================================================================================================
-Heart <- read.csv("d:/Users/user/Downloads/Framingham (1).csv") #Imports the data from the files
+Heart <- read.csv("Framingham.csv") #Imports the data from the files
 num_duplicates <- sum(duplicated(Heart)) #Detects duplicate first before deletion
 Heart <- Heart[!duplicated(Heart), ]  #"!" symbol is used to negate the function, so it only extracts the values that are not duplicates
 
