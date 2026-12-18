@@ -1,9 +1,10 @@
 {
   "version": 1,
   "locale": "en_US.UTF-8",
+  "platform": "4.5.3",
   "metadata": {
     "appmode": "shiny",
-    "entrypoint": "app.R"
+    "entrypoint": "EDA exam new.R"
   },
   "packages": {
     "shiny": {
